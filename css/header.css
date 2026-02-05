@@ -1,0 +1,55 @@
+.body{
+	margin: 0px;
+	background-color: aliceblue;
+}
+
+.header-img{
+	margin: 0px;
+	padding-left: 20px;
+}
+
+.icon{/*
+	border: 1px solid blue;
+	border-bottom: 1px solid lightgrey;
+	border-top: 0px;*/
+	background-image: url('../images/4305843 - Copy.jpg');
+	background-repeat: no-repeat;
+	background-size: cover;
+}
+
+.header-option{
+	font-size: 20px;
+	margin-top: 5px;
+	padding: 10px;
+	float: left;
+	color: lightgrey;
+	font-family: monospace;
+	border: 1px solid darkslategray;
+	border-radius: 25px;
+	border-style: outset;
+}
+
+.header-option:hover{
+	margin-top: 4px;
+	color: white;
+}
+
+
+
+.laptop{
+	display: block;
+}
+
+.mobile-ipad{
+	background-color: white;
+	display: none;
+}
+
+.option-link{
+	color: inherit;
+	text-decoration: none;
+}
+
+.medium2{
+	display: none;
+}

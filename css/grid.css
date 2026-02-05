@@ -1,0 +1,39 @@
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-gap: 5px;
+  background-color: white;
+  padding: 5px;
+}
+
+.grid-container > div {
+  background-color: lightblue;
+  text-align: center;
+  padding: 5px 0;
+  border-radius: 10px;
+}
+
+.cell {
+	min-height: 100px;
+	text-align: center;
+}
+
+.cell:hover {
+  background-color: lightgreen;
+  cursor: pointer;
+  border-radius: 15px;
+  border: 1px solid green;
+}
+
+.cell_selected {
+  min-height: 100px;
+  text-align: center;
+}
+
+.supervisor {
+  font-size: 18px;
+}
+
+.choice {
+  font-size: 15px;
+}
